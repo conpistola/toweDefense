@@ -1,0 +1,331 @@
+# depslib dependency file v1.0
+1739827862 source:c:\users\abrah\desktop\tower defense intento 3.1\economia.c
+	"economia.h"
+
+1739827862 c:\users\abrah\desktop\tower defense intento 3.1\economia.h
+	"raylib.h"
+	"mundo.h"
+
+1739827862 source:c:\users\abrah\desktop\tower defense intento 3.1\enemigo.c
+	"enemigo.h"
+	<stdlib.h>
+	<math.h>
+	<string.h>
+
+1739827862 c:\users\abrah\desktop\tower defense intento 3.1\enemigo.h
+	"mundo.h"
+
+1739825229 c:\users\abrah\desktop\tower defense intento 3.1\mundo.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"raylib.h"
+
+1739827862 source:c:\users\abrah\desktop\tower defense intento 3.1\main.c
+	"mundo.h"
+	"enemigo.h"
+	"economia.h"
+	"torreta.h"
+
+1739828647 c:\users\abrah\desktop\tower defense intento 3.1\torreta.h
+	"mundo.h"
+	"enemigo.h"
+	"economia.h"
+
+1739828412 source:c:\users\abrah\desktop\tower defense intento 3.1\mundo.c
+	"mundo.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1739828647 source:c:\users\abrah\desktop\tower defense intento 3.1\torreta.c
+	"torreta.h"
+	<math.h>
+	<stdio.h>
+
+1739957480 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.1\enemigo.c
+	"enemigo.h"
+	<stdlib.h>
+	<math.h>
+	<string.h>
+
+1739956380 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.1\enemigo.h
+	"mundo.h"
+
+1739913437 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.1\mundo.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"raylib.h"
+
+1739914192 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.1\main.c
+	"mundo.h"
+	"enemigo.h"
+	"economia.h"
+	"torreta.h"
+
+1739913817 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.1\economia.h
+	"raylib.h"
+	"enemigo.h"
+
+1739957320 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.1\torreta.h
+	"mundo.h"
+	"enemigo.h"
+	"economia.h"
+
+1739913438 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.1\mundo.c
+	"mundo.h"
+
+1739963291 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.1\torreta.c
+	"torreta.h"
+	<math.h>
+
+1739914193 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.1\economia.c
+	"economia.h"
+
+1739914179 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.2\economia.c
+	"economia.h"
+
+1739913798 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.2\economia.h
+	"raylib.h"
+	"enemigo.h"
+
+1739991571 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.2\enemigo.h
+	"mundo.h"
+
+1739913417 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.2\mundo.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"raylib.h"
+
+1739913417 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.2\mundo.c
+	"mundo.h"
+
+1739963303 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.2\torreta.c
+	"torreta.h"
+	<math.h>
+
+1739957334 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.2\torreta.h
+	"mundo.h"
+	"enemigo.h"
+	"economia.h"
+
+1739990521 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.2\enemigo.c
+	"enemigo.h"
+	<math.h>
+
+1739989414 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.2\main.c
+	"mundo.h"
+	"enemigo.h"
+	"economia.h"
+	"torreta.h"
+
+1739914179 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.2(choca contra la pared y gira)\economia.c
+	"economia.h"
+
+1739913798 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.2(choca contra la pared y gira)\economia.h
+	"raylib.h"
+	"enemigo.h"
+
+1740055971 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.2(choca contra la pared y gira)\enemigo.h
+	"mundo.h"
+
+1739913417 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.2(choca contra la pared y gira)\mundo.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"raylib.h"
+
+1740055972 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.2(choca contra la pared y gira)\main.c
+	"mundo.h"
+	"enemigo.h"
+	"economia.h"
+	"torreta.h"
+
+1739957334 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.2(choca contra la pared y gira)\torreta.h
+	"mundo.h"
+	"enemigo.h"
+	"economia.h"
+
+1740056236 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.2(choca contra la pared y gira)\mundo.c
+	"mundo.h"
+
+1739963303 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.2(choca contra la pared y gira)\torreta.c
+	"torreta.h"
+	<math.h>
+
+1740055987 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.2(choca contra la pared y gira)\enemigo.c
+	"enemigo.h"
+	<math.h>
+
+1739914179 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento prueba\economia.c
+	"economia.h"
+
+1740164971 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento prueba\economia.h
+	"raylib.h"
+	"enemigo.h"
+
+1740165928 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento prueba\enemigo.h
+	"mundo.h"
+
+1740165127 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento prueba\mundo.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"raylib.h"
+
+1740055972 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento prueba\main.c
+	"mundo.h"
+	"enemigo.h"
+	"economia.h"
+	"torreta.h"
+
+1740165127 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento prueba\torreta.h
+	"mundo.h"
+	"enemigo.h"
+	"economia.h"
+
+1740056236 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento prueba\mundo.c
+	"mundo.h"
+
+1739963303 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento prueba\torreta.c
+	"torreta.h"
+	<math.h>
+
+1740165928 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento prueba\enemigo.c
+	"enemigo.h"
+	"mundo.h"
+	<math.h>
+	<stdio.h>
+	<string.h>
+	<stdbool.h>
+
+1740828822 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.4 implementacion bicho y sonido\economia.c
+	"economia.h"
+
+1740164971 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.4 implementacion bicho y sonido\economia.h
+	"raylib.h"
+	"enemigo.h"
+
+1740738163 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.4 implementacion bicho y sonido\enemigo.h
+	"mundo.h"
+
+1740165127 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.4 implementacion bicho y sonido\mundo.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"raylib.h"
+
+1740828943 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.4 implementacion bicho y sonido\mundo.c
+	"mundo.h"
+
+1740738162 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.4 implementacion bicho y sonido\enemigo.c
+	"enemigo.h"
+	"mundo.h"
+	<math.h>
+	<stdio.h>
+	<string.h>
+	<stdbool.h>
+
+1740829102 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.4 implementacion bicho y sonido\main.c
+	"mundo.h"
+	"enemigo.h"
+	"economia.h"
+	"torreta.h"
+
+1740829143 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.4 implementacion bicho y sonido\torreta.h
+	"mundo.h"
+	"enemigo.h"
+	"economia.h"
+
+1740828738 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento 3.4 implementacion bicho y sonido\torreta.c
+	"torreta.h"
+	<math.h>
+
+1740830669 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento intento de depuracion\economia.c
+	"economia.h"
+
+1740831443 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento intento de depuracion\economia.h
+	"raylib.h"
+	"enemigo.h"
+
+1740831316 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento intento de depuracion\enemigo.h
+	"mundo.h"
+
+1740829361 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento intento de depuracion\mundo.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"raylib.h"
+
+1740829361 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento intento de depuracion\mundo.c
+	"mundo.h"
+
+1740829233 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento intento de depuracion\torreta.c
+	"torreta.h"
+	<math.h>
+
+1740829233 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento intento de depuracion\torreta.h
+	"mundo.h"
+	"enemigo.h"
+	"economia.h"
+
+1740830440 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento intento de depuracion\enemigo.c
+	"enemigo.h"
+	"mundo.h"
+	<math.h>
+	<stdio.h>
+	<string.h>
+	<stdbool.h>
+
+1740830757 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense intento intento de depuracion\main.c
+	"mundo.h"
+	"enemigo.h"
+	"economia.h"
+	"torreta.h"
+	"raylib.h"
+
+1742475849 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense final\economia.c
+	"economia.h"
+
+1742475849 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense final\economia.h
+	"raylib.h"
+	"enemigo.h"
+
+1742558433 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense final\enemigo.h
+	"mundo.h"
+
+1742475850 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense final\mundo.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"raylib.h"
+
+1742475850 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense final\enemigo.c
+	"enemigo.h"
+	"mundo.h"
+	<math.h>
+	<stdio.h>
+	<string.h>
+	<stdbool.h>
+
+1742475850 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense final\main.c
+	"mundo.h"
+	"enemigo.h"
+	"economia.h"
+	"torreta.h"
+	"raylib.h"
+
+1742558433 g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense final\torreta.h
+	"mundo.h"
+	"enemigo.h"
+	"economia.h"
+
+1742475850 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense final\mundo.c
+	"mundo.h"
+
+1742475851 source:g:\mi unidad\curso 24 25\programacion\proyecto_codeblock\tower denfense\tower defense final\torreta.c
+	"torreta.h"
+	<math.h>
+
